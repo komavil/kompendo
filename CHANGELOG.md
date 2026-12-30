@@ -1,0 +1,18 @@
+# Journal des versions
+
+## 0.0.1-alpha
+
+Première version publique.
+
+- **Dossier** Word et PDF, schémas compris
+- **Modèles** modifiables
+- **Un dossier** par client, site ou cluster
+- **Versions** et différences
+- **Planification** ou à chaque changement
+- **Inventaire** avec recherche
+- **Import** depuis kartovia
+- **Connexion** : comptes locaux, double authentification, Active Directory, Keycloak
+- **Sauvegarde** chiffrée, à la main ou planifiée
+- **Mises à jour** depuis l'interface
+- **Thème** : clair ou sombre
+- **Langues** : français, anglais

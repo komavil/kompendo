@@ -1,0 +1,21 @@
+# Dépendances de l'image Docker (versions figées, mêmes que kisk à la même date). L'appliance immuable prend les
+# paquets Debian 13 équivalents, sauf cryptography / cffi / smbprotocol / pyspnego (roues figées par empreinte,
+# appliance/build-appli.sh).
+fastapi==0.168.3
+uvicorn==0.58.0
+httpx==0.29.0
+cryptography==51.0.1
+PyJWT[crypto]==2.15.1
+ldap3==2.9.1
+qrcode==8.3.1
+PyYAML==6.0.2
+# sauvegarde de l'application (.kbak) : compression, destinations SMB 2/3 et SFTP (NFS : libnfs du système)
+zstandard==0.26.0
+smbprotocol==1.18.0
+paramiko==5.1.0
+# dossier d'exploitation : Word (python-docx, lxml), PDF (reportlab), schémas en PNG (Pillow) ; mêmes séries que les
+# paquets Debian 13 de l'appliance (python3-docx 1.1.2) ; reportlab et Pillow : mêmes versions dans l'appliance (roues) ; reportlab reste
+# en 4.x ; Pillow 13 dans l image : failles de la 12.x corrigées seulement en 13.0
+python-docx==1.2.0
+reportlab==4.4.10
+pillow==13.0.0
