@@ -21,7 +21,7 @@ UNITES="$(kompendo-ctl unites /etc/systemd/system)"
 systemctl enable $UNITES nftables.service
 chown root:root /etc/systemd/system/kompendo*
 chmod 644 /etc/systemd/system/kompendo*.service /etc/systemd/system/kompendo*.path /etc/systemd/system/kompendo*.timer
-# bannière : /etc/issue minimal, le détail (adresse, empreinte, compte, code d'enrôlement, secours) est écrit par
+# bannière : /etc/issue minimal, le détail (adresse, empreinte, compte, code de premier accès, secours) est écrit par
 # kompendo-premier dans /etc/issue.d/kompendo.issue
 # sans numéro de version : /etc n'est pas remplacé par la voie « services », un fichier changé ici l'écarterait à chaque version
 printf '\nkompendo \\l\n' > /etc/issue
