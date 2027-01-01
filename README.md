@@ -8,6 +8,10 @@
 **The operations manual that updates itself**, in Word and PDF.
 Version 0.0.1-alpha. *[Français](README.fr.md)*
 
+| Dashboard | Virtual diagram |
+|---|---|
+| ![Dashboard](docs/images/dashboard-en-dark.png) | ![Virtual diagram](docs/images/virtual-diagram-en-dark.png) |
+
 ## Install
 
 [Latest release](https://github.com/komavil/kompendo/releases)

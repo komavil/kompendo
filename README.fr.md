@@ -8,6 +8,10 @@
 **Le dossier d'exploitation qui se met à jour tout seul**, en Word et en PDF.
 Version 0.0.1-alpha. *[English](README.md)*
 
+| Tableau de bord | Schéma virtuel |
+|---|---|
+| ![Tableau de bord](docs/images/dashboard-fr-dark.png) | ![Schéma virtuel](docs/images/virtual-diagram-fr-dark.png) |
+
 ## Installation
 
 [Dernière version](https://github.com/komavil/kompendo/releases)
