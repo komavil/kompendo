@@ -187,6 +187,8 @@ def test_sys06_surface_pillow_lxml_limitee():
 
 
 def test_sys06_failles_ignorees_justifiees():
+    if not (RACINE / ".gitlab-ci.yml").exists():
+        pytest.skip("copie publique : intégration GitLab non publiée")
     ci = (RACINE / ".gitlab-ci.yml").read_text()
     ignorees = re.findall(r"--ignore-vuln (\S+)", ci)
     job = ci.split("\npip-audit:", 1)[1].split("\nsecret-scan:", 1)[0]
