@@ -5,6 +5,8 @@
   </picture>
 </h1>
 
+**by [Komavil](https://komavil.eu)** · [GitHub](https://github.com/komavil) · [YouTube](https://www.youtube.com/@komavil)
+
 **Le dossier d'exploitation qui se met à jour tout seul**, en Word et en PDF.
 Version 0.0.1-alpha. *[English](README.md)*
 
