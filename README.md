@@ -5,6 +5,8 @@
   </picture>
 </h1>
 
+**by [Komavil](https://komavil.eu)** · [GitHub](https://github.com/komavil) · [YouTube](https://www.youtube.com/@komavil)
+
 **The operations manual that updates itself**, in Word and PDF.
 Version 0.0.1-alpha. *[Français](README.fr.md)*
 
